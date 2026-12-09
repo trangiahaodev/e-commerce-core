@@ -1,0 +1,819 @@
+[
+  {
+    "categoryName": "Organic Fruits",
+    "products": [
+      {
+        "name": "Fuji Apples",
+        "description": "Crisp, sweet, and locally sourced organic Fuji apples.",
+        "brand": "GreenHarvest Local",
+        "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6faa6?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": true,
+        "isRecommended": true,
+        "rating": 4.8,
+        "salesCount": 1250,
+        "certifications": ["USDA Organic", "Local Grown"],
+        "diets": ["Vegan", "Raw", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "1kg", "packaging": "Bag" }, "price": 5.99, "stockQuantity": 150 },
+          { "attributes": { "weight": "3kg", "packaging": "Crate" }, "price": 15.50, "stockQuantity": 50 }
+        ]
+      },
+      {
+        "name": "Cavendish Bananas",
+        "description": "Perfectly ripe, sweet, and potassium-rich yellow bananas.",
+        "brand": "TropiFarms",
+        "imageUrl": "https://images.unsplash.com/photo-1571501478200-26425b0f3db1?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.5,
+        "salesCount": 3400,
+        "certifications": ["Fair Trade", "GlobalGAP"],
+        "diets": ["Vegan", "Raw", "Keto-Friendly"],
+        "variants": [
+          { "attributes": { "count": "5-6", "format": "Bunch" }, "price": 2.50, "stockQuantity": 200 }
+        ]
+      },
+      {
+        "name": "Navel Oranges",
+        "description": "Juicy, seedless navel oranges bursting with Vitamin C.",
+        "brand": "CitrusGrove",
+        "imageUrl": "https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": true,
+        "isRecommended": false,
+        "rating": 4.7,
+        "salesCount": 890,
+        "certifications": ["GlobalGAP"],
+        "diets": ["Vegan", "Raw"],
+        "variants": [
+          { "attributes": { "weight": "1kg", "packaging": "Net" }, "price": 4.50, "stockQuantity": 120 },
+          { "attributes": { "weight": "5kg", "packaging": "Box" }, "price": 18.00, "stockQuantity": 40 }
+        ]
+      },
+      {
+        "name": "Hass Avocados",
+        "description": "Creamy, rich Hass avocados ready to eat or mash.",
+        "brand": "EarthRoot",
+        "imageUrl": "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.9,
+        "salesCount": 2100,
+        "certifications": ["USDA Organic", "Fair Trade"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "count": "2", "packaging": "Pack" }, "price": 3.99, "stockQuantity": 150 },
+          { "attributes": { "count": "6", "packaging": "Tray" }, "price": 10.50, "stockQuantity": 80 }
+        ]
+      },
+      {
+        "name": "Red Seedless Grapes",
+        "description": "Plump and sweet red grapes, perfect for healthy snacking.",
+        "brand": "VineYard Fresh",
+        "imageUrl": "https://images.unsplash.com/photo-1596363505729-4190a9506133?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": true,
+        "isRecommended": false,
+        "rating": 4.6,
+        "salesCount": 1100,
+        "certifications": ["GlobalGAP"],
+        "diets": ["Vegan", "Raw"],
+        "variants": [
+          { "attributes": { "weight": "500g", "packaging": "Punnet" }, "price": 4.99, "stockQuantity": 100 }
+        ]
+      }
+    ]
+  },
+  {
+    "categoryName": "Fresh Vegetables",
+    "products": [
+      {
+        "name": "Organic Bell Peppers",
+        "description": "Bright, crunchy, and vitamin-rich bell peppers in assorted colors.",
+        "brand": "EarthRoot",
+        "imageUrl": "https://images.unsplash.com/photo-1563514258-b16b25121b66?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.7,
+        "salesCount": 1450,
+        "certifications": ["USDA Organic"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "count": "1", "format": "Single" }, "price": 1.20, "stockQuantity": 200 },
+          { "attributes": { "count": "3", "color": "Mixed", "packaging": "Pack" }, "price": 3.00, "stockQuantity": 100 }
+        ]
+      },
+      {
+        "name": "English Cucumbers",
+        "description": "Crisp, seedless cucumbers ideal for salads and juicing.",
+        "brand": "GreenHarvest Greenhouse",
+        "imageUrl": "https://images.unsplash.com/photo-1604977042946-1eecc30f269e?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.4,
+        "salesCount": 980,
+        "certifications": ["Hydroponic Certified"],
+        "diets": ["Vegan", "Keto"],
+        "variants": [
+          { "attributes": { "count": "1", "format": "Piece" }, "price": 1.50, "stockQuantity": 180 }
+        ]
+      },
+      {
+        "name": "Cherry Tomatoes",
+        "description": "Bite-sized, exceptionally sweet cherry tomatoes on the vine.",
+        "brand": "SunKissed",
+        "imageUrl": "https://images.unsplash.com/photo-1562059390-a761a084768e?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": true,
+        "isRecommended": true,
+        "rating": 4.9,
+        "salesCount": 2600,
+        "certifications": ["USDA Organic", "Local Grown"],
+        "diets": ["Vegan", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "250g", "packaging": "Punnet" }, "price": 3.50, "stockQuantity": 150 },
+          { "attributes": { "weight": "500g", "packaging": "Bulk Box" }, "price": 6.00, "stockQuantity": 60 }
+        ]
+      },
+      {
+        "name": "Zucchini Squash",
+        "description": "Tender and versatile green zucchini.",
+        "brand": "EarthRoot",
+        "imageUrl": "https://images.unsplash.com/photo-1518568740560-323116fbfaed?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": true,
+        "isRecommended": false,
+        "rating": 4.5,
+        "salesCount": 750,
+        "certifications": ["GlobalGAP"],
+        "diets": ["Vegan", "Keto"],
+        "variants": [
+          { "attributes": { "weight": "500g", "packaging": "Pack" }, "price": 2.99, "stockQuantity": 110 }
+        ]
+      },
+      {
+        "name": "Broccoli Crowns",
+        "description": "Nutrient-dense green broccoli crowns, ready to steam or roast.",
+        "brand": "GreenHarvest Local",
+        "imageUrl": "https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.8,
+        "salesCount": 1800,
+        "certifications": ["Local Grown"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "count": "1", "format": "Crown" }, "price": 2.25, "stockQuantity": 130 },
+          { "attributes": { "weight": "1kg", "packaging": "Bulk Bag" }, "price": 6.50, "stockQuantity": 45 }
+        ]
+      }
+    ]
+  },
+  {
+    "categoryName": "Leafy Greens",
+    "products": [
+      {
+        "name": "Crisp Romaine Lettuce",
+        "description": "Fresh, crunchy organic Romaine lettuce heads.",
+        "brand": "GreenHarvest Greenhouse",
+        "imageUrl": "https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.3,
+        "salesCount": 820,
+        "certifications": ["Hydroponic Certified"],
+        "diets": ["Vegan", "Keto"],
+        "variants": [
+          { "attributes": { "count": "1", "format": "Head" }, "price": 2.99, "stockQuantity": 80 },
+          { "attributes": { "count": "3", "packaging": "Pack" }, "price": 7.50, "stockQuantity": 35 }
+        ]
+      },
+      {
+        "name": "Baby Spinach",
+        "description": "Tender, pre-washed baby spinach leaves. Rich in iron.",
+        "brand": "GreenHarvest Greenhouse",
+        "imageUrl": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.8,
+        "salesCount": 2900,
+        "certifications": ["USDA Organic", "Washed & Ready"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "200g", "packaging": "Clamshell" }, "price": 4.50, "stockQuantity": 110 }
+        ]
+      },
+      {
+        "name": "Curly Kale",
+        "description": "Sturdy, nutrient-packed curly kale leaves.",
+        "brand": "EarthRoot",
+        "imageUrl": "https://images.unsplash.com/photo-1524179091875-c1c045b13dcb?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": true,
+        "isRecommended": false,
+        "rating": 4.6,
+        "salesCount": 640,
+        "certifications": ["USDA Organic"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "count": "1", "format": "Bunch" }, "price": 3.00, "stockQuantity": 90 }
+        ]
+      },
+      {
+        "name": "Arugula (Rocket)",
+        "description": "Peppery arugula leaves, excellent for gourmet salads and pizzas.",
+        "brand": "GreenHarvest Greenhouse",
+        "imageUrl": "https://images.unsplash.com/photo-1564834724105-918b73d1b9e0?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.7,
+        "salesCount": 1150,
+        "certifications": ["Hydroponic Certified"],
+        "diets": ["Vegan", "Keto"],
+        "variants": [
+          { "attributes": { "weight": "150g", "packaging": "Clamshell" }, "price": 3.99, "stockQuantity": 100 }
+        ]
+      },
+      {
+        "name": "Iceberg Lettuce",
+        "description": "Classic, ultra-crisp iceberg lettuce head.",
+        "brand": "EarthRoot",
+        "imageUrl": "https://images.unsplash.com/photo-1556801712-76c8eb07bbc9?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.2,
+        "salesCount": 1500,
+        "certifications": ["GlobalGAP"],
+        "diets": ["Vegan", "Keto"],
+        "variants": [
+          { "attributes": { "count": "1", "format": "Head" }, "price": 2.50, "stockQuantity": 120 }
+        ]
+      }
+    ]
+  },
+  {
+    "categoryName": "Root Vegetables",
+    "products": [
+      {
+        "name": "Russet Potatoes",
+        "description": "High-starch potatoes ideal for baking, mashing, or roasting.",
+        "brand": "EarthRoot",
+        "imageUrl": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": true,
+        "isRecommended": true,
+        "rating": 4.9,
+        "salesCount": 4200,
+        "certifications": ["Local Grown"],
+        "diets": ["Vegan", "Gluten-Free"],
+        "variants": [
+          { "attributes": { "weight": "2kg", "packaging": "Bag" }, "price": 4.99, "stockQuantity": 100 },
+          { "attributes": { "weight": "5kg", "packaging": "Sack" }, "price": 10.50, "stockQuantity": 40 }
+        ]
+      },
+      {
+        "name": "Organic Carrots",
+        "description": "Crunchy, sweet organic carrots.",
+        "brand": "GreenHarvest Farms",
+        "imageUrl": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.7,
+        "salesCount": 3100,
+        "certifications": ["USDA Organic"],
+        "diets": ["Vegan", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "1kg", "format": "Bunch" }, "price": 2.99, "stockQuantity": 120 }
+        ]
+      },
+      {
+        "name": "Red Radishes",
+        "description": "Spicy, crisp red radishes with edible leafy tops.",
+        "brand": "EarthRoot",
+        "imageUrl": "https://images.unsplash.com/photo-1582236814349-8c65f94901ba?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": true,
+        "isRecommended": false,
+        "rating": 4.4,
+        "salesCount": 520,
+        "certifications": ["Local Grown"],
+        "diets": ["Vegan", "Keto"],
+        "variants": [
+          { "attributes": { "count": "1", "format": "Bunch" }, "price": 1.99, "stockQuantity": 80 }
+        ]
+      },
+      {
+        "name": "Sweet Potatoes",
+        "description": "Vibrant orange sweet potatoes, packed with beta-carotene.",
+        "brand": "EarthRoot",
+        "imageUrl": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": true,
+        "isRecommended": true,
+        "rating": 4.8,
+        "salesCount": 2750,
+        "certifications": ["USDA Organic", "Fair Trade"],
+        "diets": ["Vegan", "Paleo", "Gluten-Free"],
+        "variants": [
+          { "attributes": { "weight": "1kg", "packaging": "Net" }, "price": 3.99, "stockQuantity": 110 }
+        ]
+      },
+      {
+        "name": "Red Beets",
+        "description": "Earthy, sweet red beets, perfect for roasting or juicing.",
+        "brand": "GreenHarvest Farms",
+        "imageUrl": "https://images.unsplash.com/photo-1589146522336-7e23117dd4fa?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": true,
+        "isRecommended": false,
+        "rating": 4.5,
+        "salesCount": 680,
+        "certifications": ["USDA Organic"],
+        "diets": ["Vegan", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "1kg", "format": "Bunch" }, "price": 3.50, "stockQuantity": 70 }
+        ]
+      }
+    ]
+  },
+  {
+    "categoryName": "Herbs & Aromatics",
+    "products": [
+      {
+        "name": "Fresh Sweet Basil",
+        "description": "Highly aromatic sweet basil leaves, harvested daily.",
+        "brand": "GreenHarvest Greenhouse",
+        "imageUrl": "https://images.unsplash.com/photo-1615486171448-4fd9c595088d?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.9,
+        "salesCount": 3600,
+        "certifications": ["Hydroponic Certified"],
+        "diets": ["Vegan", "Keto"],
+        "variants": [
+          { "attributes": { "weight": "50g", "format": "Bunch" }, "price": 1.99, "stockQuantity": 90 },
+          { "attributes": { "format": "Live Potted Plant" }, "price": 4.50, "stockQuantity": 25 }
+        ]
+      },
+      {
+        "name": "Organic Garlic Bulbs",
+        "description": "Pungent, firm garlic bulbs. A universal kitchen staple.",
+        "brand": "EarthRoot",
+        "imageUrl": "https://images.unsplash.com/photo-1540148426941-863a131b7941?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.8,
+        "salesCount": 4900,
+        "certifications": ["USDA Organic"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "count": "3", "packaging": "Mesh" }, "price": 2.50, "stockQuantity": 300 },
+          { "attributes": { "weight": "1kg", "packaging": "Sack" }, "price": 8.99, "stockQuantity": 45 }
+        ]
+      },
+      {
+        "name": "Yellow Onions",
+        "description": "Versatile yellow onions with a perfect balance of sweet and sharp flavors.",
+        "brand": "EarthRoot",
+        "imageUrl": "https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.7,
+        "salesCount": 5100,
+        "certifications": ["Local Grown"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "1kg", "packaging": "Sack" }, "price": 3.00, "stockQuantity": 150 },
+          { "attributes": { "weight": "3kg", "packaging": "Net" }, "price": 8.00, "stockQuantity": 50 }
+        ]
+      },
+      {
+        "name": "Fresh Cilantro (Coriander)",
+        "description": "Bright, citrusy cilantro leaves and stems.",
+        "brand": "GreenHarvest Greenhouse",
+        "imageUrl": "https://images.unsplash.com/photo-1595858694080-d0966f2f2560?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.6,
+        "salesCount": 2200,
+        "certifications": ["Hydroponic Certified"],
+        "diets": ["Vegan", "Keto"],
+        "variants": [
+          { "attributes": { "weight": "50g", "format": "Bunch" }, "price": 1.50, "stockQuantity": 120 }
+        ]
+      },
+      {
+        "name": "Ginger Root",
+        "description": "Fresh, spicy, and fragrant ginger root.",
+        "brand": "TropiSpice",
+        "imageUrl": "https://images.unsplash.com/photo-1596333918076-d18392ba94a4?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.5,
+        "salesCount": 1100,
+        "certifications": ["GlobalGAP"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "250g", "format": "Piece" }, "price": 2.99, "stockQuantity": 90 }
+        ]
+      }
+    ]
+  },
+  {
+    "categoryName": "Exotic Fruits",
+    "products": [
+      {
+        "name": "Mango (Kent Variety)",
+        "description": "Sweet, juicy, and fiberless tropical mangoes.",
+        "brand": "TropiFarms",
+        "imageUrl": "https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": true,
+        "isRecommended": true,
+        "rating": 4.9,
+        "salesCount": 2400,
+        "certifications": ["Fair Trade"],
+        "diets": ["Vegan", "Raw"],
+        "variants": [
+          { "attributes": { "count": "1", "format": "Single" }, "price": 2.50, "stockQuantity": 100 },
+          { "attributes": { "count": "8", "packaging": "Case" }, "price": 18.00, "stockQuantity": 30 }
+        ]
+      },
+      {
+        "name": "Pineapple",
+        "description": "Golden, perfectly ripened whole pineapple.",
+        "brand": "TropiFarms",
+        "imageUrl": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.7,
+        "salesCount": 1300,
+        "certifications": ["Fair Trade", "GlobalGAP"],
+        "diets": ["Vegan", "Raw"],
+        "variants": [
+          { "attributes": { "count": "1", "format": "Whole" }, "price": 4.99, "stockQuantity": 80 }
+        ]
+      },
+      {
+        "name": "Dragon Fruit (Pitaya)",
+        "description": "Vibrant pink skin with sweet, speckled white flesh.",
+        "brand": "ExoticHarvest",
+        "imageUrl": "https://images.unsplash.com/photo-1527324483737-fb4672e185cd?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": true,
+        "isRecommended": false,
+        "rating": 4.6,
+        "salesCount": 650,
+        "certifications": ["GlobalGAP"],
+        "diets": ["Vegan", "Raw"],
+        "variants": [
+          { "attributes": { "count": "1", "format": "Single" }, "price": 5.50, "stockQuantity": 60 }
+        ]
+      },
+      {
+        "name": "Papaya",
+        "description": "Large, sweet papaya loaded with enzymes and vitamins.",
+        "brand": "TropiFarms",
+        "imageUrl": "https://images.unsplash.com/photo-1517282009859-f000ec3b26fe?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.4,
+        "salesCount": 420,
+        "certifications": ["GlobalGAP"],
+        "diets": ["Vegan", "Raw"],
+        "variants": [
+          { "attributes": { "format": "Half Cut", "packaging": "Wrapped" }, "price": 3.99, "stockQuantity": 40 },
+          { "attributes": { "count": "1", "format": "Whole" }, "price": 7.00, "stockQuantity": 50 }
+        ]
+      },
+      {
+        "name": "Passion Fruit",
+        "description": "Wrinkled skin giving way to tart, aromatic, and jelly-like pulp.",
+        "brand": "ExoticHarvest",
+        "imageUrl": "https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": true,
+        "isRecommended": true,
+        "rating": 4.8,
+        "salesCount": 1150,
+        "certifications": ["Fair Trade"],
+        "diets": ["Vegan", "Raw"],
+        "variants": [
+          { "attributes": { "count": "3", "packaging": "Pack" }, "price": 4.50, "stockQuantity": 70 }
+        ]
+      }
+    ]
+  },
+  {
+    "categoryName": "Mushrooms & Fungi",
+    "products": [
+      {
+        "name": "White Button Mushrooms",
+        "description": "Mild and versatile, perfect for cooking or eating raw.",
+        "brand": "FungiFarms",
+        "imageUrl": "https://images.unsplash.com/photo-1511914265872-c40672604a80?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.6,
+        "salesCount": 1850,
+        "certifications": ["Local Grown"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "250g", "packaging": "Punnet" }, "price": 2.99, "stockQuantity": 120 }
+        ]
+      },
+      {
+        "name": "Portobello Mushrooms",
+        "description": "Large, meaty caps ideal for grilling or stuffing.",
+        "brand": "FungiFarms",
+        "imageUrl": "https://images.unsplash.com/photo-1590847953257-2689c15814e4?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.8,
+        "salesCount": 1400,
+        "certifications": ["USDA Organic"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "count": "2", "packaging": "Pack" }, "price": 4.50, "stockQuantity": 80 }
+        ]
+      },
+      {
+        "name": "Shiitake Mushrooms",
+        "description": "Rich, umami-packed shiitake mushrooms.",
+        "brand": "UmamiHarvest",
+        "imageUrl": "https://images.unsplash.com/photo-1627914800762-cb03f47e3a35?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": true,
+        "isRecommended": true,
+        "rating": 4.9,
+        "salesCount": 950,
+        "certifications": ["USDA Organic"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "150g", "packaging": "Pack" }, "price": 5.99, "stockQuantity": 60 }
+        ]
+      },
+      {
+        "name": "Oyster Mushrooms",
+        "description": "Delicate, velvety texture with a mild flavor.",
+        "brand": "UmamiHarvest",
+        "imageUrl": "https://images.unsplash.com/photo-1583060232470-e555d4924cbf?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": true,
+        "isRecommended": false,
+        "rating": 4.7,
+        "salesCount": 620,
+        "certifications": ["Local Grown"],
+        "diets": ["Vegan", "Keto"],
+        "variants": [
+          { "attributes": { "weight": "200g", "format": "Cluster" }, "price": 4.99, "stockQuantity": 50 }
+        ]
+      },
+      {
+        "name": "Cremini (Baby Bella)",
+        "description": "Firm texture and deeper flavor than white button mushrooms.",
+        "brand": "FungiFarms",
+        "imageUrl": "https://images.unsplash.com/photo-1604085444648-52b3da342207?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.5,
+        "salesCount": 1100,
+        "certifications": ["USDA Organic"],
+        "diets": ["Vegan", "Keto"],
+        "variants": [
+          { "attributes": { "weight": "250g", "packaging": "Punnet" }, "price": 3.50, "stockQuantity": 100 }
+        ]
+      }
+    ]
+  },
+  {
+    "categoryName": "Frozen Produce",
+    "products": [
+      {
+        "name": "Flash-Frozen Mixed Berries",
+        "description": "A blend of strawberries, blueberries, and raspberries.",
+        "brand": "Arctic Harvest",
+        "imageUrl": "https://images.unsplash.com/photo-1574722772633-e4014e0eb867?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.8,
+        "salesCount": 3100,
+        "certifications": ["USDA Organic"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "1kg", "packaging": "Resealable Bag" }, "price": 9.99, "stockQuantity": 120 }
+        ]
+      },
+      {
+        "name": "Organic Sweet Peas",
+        "description": "Tender sweet peas, blanched and frozen.",
+        "brand": "Arctic Harvest",
+        "imageUrl": "https://images.unsplash.com/photo-1550985543-f47f38aeea9d?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.6,
+        "salesCount": 2200,
+        "certifications": ["USDA Organic"],
+        "diets": ["Vegan", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "500g", "packaging": "Bag" }, "price": 3.49, "stockQuantity": 200 }
+        ]
+      },
+      {
+        "name": "Frozen Sweet Corn",
+        "description": "Kernels stripped at peak ripeness and flash-frozen.",
+        "brand": "Arctic Harvest",
+        "imageUrl": "https://images.unsplash.com/photo-1629819777590-d4fb3ba2ff37?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.5,
+        "salesCount": 1950,
+        "certifications": ["Non-GMO Project Verified"],
+        "diets": ["Vegan"],
+        "variants": [
+          { "attributes": { "weight": "750g", "packaging": "Bag" }, "price": 4.50, "stockQuantity": 150 }
+        ]
+      },
+      {
+        "name": "Frozen Mango Chunks",
+        "description": "Pre-cut mango chunks, perfect for smoothies.",
+        "brand": "Arctic Harvest",
+        "imageUrl": "https://images.unsplash.com/photo-1605807646983-377bc5a76493?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.7,
+        "salesCount": 2700,
+        "certifications": ["Fair Trade"],
+        "diets": ["Vegan", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "1kg", "packaging": "Bag" }, "price": 8.99, "stockQuantity": 90 }
+        ]
+      },
+      {
+        "name": "Frozen Chopped Spinach",
+        "description": "Conveniently portioned chopped spinach.",
+        "brand": "Arctic Harvest",
+        "imageUrl": "https://images.unsplash.com/photo-1601053075218-3617be33cba7?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.4,
+        "salesCount": 1400,
+        "certifications": ["USDA Organic"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "500g", "format": "Block" }, "price": 2.99, "stockQuantity": 180 }
+        ]
+      }
+    ]
+  },
+  {
+    "categoryName": "Pantry Staples",
+    "products": [
+      {
+        "name": "Extra Virgin Olive Oil",
+        "description": "Cold-pressed, unrefined olive oil with a robust flavor.",
+        "brand": "TuscanGold",
+        "imageUrl": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.9,
+        "salesCount": 5400,
+        "certifications": ["USDA Organic", "Non-GMO Project Verified"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "volume": "500ml", "packaging": "Bottle" }, "price": 9.50, "stockQuantity": 80 },
+          { "attributes": { "volume": "1L", "packaging": "Bottle" }, "price": 16.00, "stockQuantity": 60 }
+        ]
+      },
+      {
+        "name": "Double-Concentrated Tomato Paste",
+        "description": "Rich, robust tomato paste made from sun-ripened Italian tomatoes.",
+        "brand": "Nonna's Pantry",
+        "imageUrl": "https://images.unsplash.com/photo-1586208958839-06c17cac430b?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.8,
+        "salesCount": 4200,
+        "certifications": ["USDA Organic"],
+        "diets": ["Vegan", "Keto"],
+        "variants": [
+          { "attributes": { "weight": "200g", "packaging": "Tube" }, "price": 3.99, "stockQuantity": 150 },
+          { "attributes": { "weight": "500g", "packaging": "Jar" }, "price": 7.50, "stockQuantity": 60 }
+        ]
+      },
+      {
+        "name": "Balsamic Vinegar of Modena",
+        "description": "Aged, sweet, and tangy balsamic vinegar.",
+        "brand": "TuscanGold",
+        "imageUrl": "https://images.unsplash.com/photo-1599813188981-229ef3ee17a1?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.9,
+        "salesCount": 1850,
+        "certifications": ["IGP Certified"],
+        "diets": ["Vegan"],
+        "variants": [
+          { "attributes": { "volume": "250ml", "packaging": "Glass Bottle" }, "price": 12.99, "stockQuantity": 50 }
+        ]
+      },
+      {
+        "name": "Coarse Sea Salt",
+        "description": "Pure, unrefined sea salt crystals.",
+        "brand": "OceanHarvest",
+        "imageUrl": "https://images.unsplash.com/photo-1621504958190-67127ee6f443?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.7,
+        "salesCount": 6100,
+        "certifications": ["Natural Certified"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "500g", "packaging": "Grinder" }, "price": 6.50, "stockQuantity": 100 },
+          { "attributes": { "weight": "1kg", "packaging": "Refill Bag" }, "price": 8.00, "stockQuantity": 120 }
+        ]
+      },
+      {
+        "name": "Whole Black Peppercorns",
+        "description": "Aromatic, premium whole black peppercorns.",
+        "brand": "SpiceRoute",
+        "imageUrl": "https://images.unsplash.com/photo-1596647900984-b03a3d548325?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.8,
+        "salesCount": 3300,
+        "certifications": ["USDA Organic"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "200g", "packaging": "Jar" }, "price": 5.99, "stockQuantity": 90 }
+        ]
+      }
+    ]
+  },
+  {
+    "categoryName": "Nuts & Seeds",
+    "products": [
+      {
+        "name": "Raw Almonds",
+        "description": "Unsalted, raw almonds packed with protein and healthy fats.",
+        "brand": "NutriCrunch",
+        "imageUrl": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.8,
+        "salesCount": 4500,
+        "certifications": ["USDA Organic"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "500g", "packaging": "Pouch" }, "price": 8.99, "stockQuantity": 110 },
+          { "attributes": { "weight": "1kg", "packaging": "Bulk Bag" }, "price": 16.50, "stockQuantity": 50 }
+        ]
+      },
+      {
+        "name": "Walnut Halves",
+        "description": "Premium shelled walnut halves, perfect for baking or snacking.",
+        "brand": "NutriCrunch",
+        "imageUrl": "https://images.unsplash.com/photo-1591501308365-226e646eb3de?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.7,
+        "salesCount": 2100,
+        "certifications": ["USDA Organic"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "400g", "packaging": "Pouch" }, "price": 9.50, "stockQuantity": 80 }
+        ]
+      },
+      {
+        "name": "Chia Seeds",
+        "description": "High-fiber, omega-3 rich black chia seeds.",
+        "brand": "SuperSeed",
+        "imageUrl": "https://images.unsplash.com/photo-1601002931201-9a7dcbcf28b8?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": true,
+        "rating": 4.9,
+        "salesCount": 3800,
+        "certifications": ["USDA Organic", "Non-GMO Project Verified"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "500g", "packaging": "Bag" }, "price": 6.99, "stockQuantity": 140 }
+        ]
+      },
+      {
+        "name": "Roasted Sunflower Seeds",
+        "description": "Lightly salted, shelled sunflower seeds.",
+        "brand": "SuperSeed",
+        "imageUrl": "https://images.unsplash.com/photo-1599805903932-a5ecb5cc93ea?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": false,
+        "isRecommended": false,
+        "rating": 4.6,
+        "salesCount": 1700,
+        "certifications": ["Non-GMO Project Verified"],
+        "diets": ["Vegan", "Keto"],
+        "variants": [
+          { "attributes": { "weight": "250g", "packaging": "Pack" }, "price": 3.50, "stockQuantity": 160 }
+        ]
+      },
+      {
+        "name": "Pumpkin Seeds (Pepitas)",
+        "description": "Raw, hulled green pumpkin seeds.",
+        "brand": "SuperSeed",
+        "imageUrl": "https://images.unsplash.com/photo-1603565985011-8e0b6863ec85?auto=format&fit=crop&w=500&q=60",
+        "isSeasonal": true,
+        "isRecommended": false,
+        "rating": 4.5,
+        "salesCount": 1250,
+        "certifications": ["USDA Organic"],
+        "diets": ["Vegan", "Keto", "Paleo"],
+        "variants": [
+          { "attributes": { "weight": "300g", "packaging": "Pouch" }, "price": 5.50, "stockQuantity": 100 }
+        ]
+      }
+    ]
+  }
+]
