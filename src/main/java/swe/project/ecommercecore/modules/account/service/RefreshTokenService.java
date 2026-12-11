@@ -47,7 +47,7 @@ public class RefreshTokenService {
         // 3. Update the fields (whether it is new or existing)
         refreshToken.setUser(user);
         refreshToken.setToken(UUID.randomUUID().toString()); // Generate the new random token
-        refreshToken.setExpiryDate(Instant.now().plusMillis(86400000)); // Set new expiration (e.g., 24 hours)
+        refreshToken.setExpiryDate(Instant.now().plusMillis(refreshTokenDurationMs)); // Set new expiration (e.g., 24 hours)
 
         // 4. Save it back to the database.
         // If it already had an ID, Hibernate will safely run an UPDATE instead of an INSERT!

@@ -1,5 +1,7 @@
 package swe.project.ecommercecore.config;
 
+import swe.project.ecommercecore.modules.account.entity.Role;
+import swe.project.ecommercecore.modules.account.repository.RoleRepository;
 import swe.project.ecommercecore.modules.product.dto.seed.SeedCategoryDto;
 import swe.project.ecommercecore.modules.product.entity.Category;
 import swe.project.ecommercecore.modules.product.entity.Inventory;
@@ -35,6 +37,7 @@ public class DatabaseSeeder implements CommandLineRunner {
     private final ProductRepository productRepository;
     private final CategoryRepository categoryRepository;
     private final InventoryRepository inventoryRepository;
+    private final RoleRepository roleRepository;
     private final ObjectMapper objectMapper;
     private final ResourceLoader resourceLoader;
 
@@ -45,6 +48,8 @@ public class DatabaseSeeder implements CommandLineRunner {
     @Override
     @Transactional
     public void run(String... args) throws Exception {
+        seedRoles();
+
         if (productRepository.count() > 0) {
             log.info("Database already contains product data. Skipping seeder.");
             return;
@@ -56,7 +61,8 @@ public class DatabaseSeeder implements CommandLineRunner {
         try (InputStream inputStream = resource.getInputStream()) {
             List<SeedCategoryDto> categories = objectMapper.readValue(
                     inputStream,
-                    new TypeReference<>() {}
+                    new TypeReference<>() {
+                    }
             );
 
             for (SeedCategoryDto categoryDto : categories) {
@@ -131,6 +137,21 @@ public class DatabaseSeeder implements CommandLineRunner {
             log.info("Database seeding completed successfully!");
         } catch (Exception e) {
             log.error("Failed to seed database: {}", e.getMessage(), e);
+        }
+    }
+
+    private void seedRoles() {
+        createRoleIfNotExists("ROLE_BUYER", "BUYER");
+        createRoleIfNotExists("ROLE_ADMIN", "ADMIN");
+    }
+
+    public void createRoleIfNotExists(String roleId, String roleName) {
+        if (roleRepository.findByRoleName(roleName).isEmpty()) {
+            Role role = new Role();
+            role.setRoleId(roleId);
+            role.setRoleName(roleName);
+            roleRepository.save(role);
+            log.info("Seeded role: {}", roleName);
         }
     }
 }
